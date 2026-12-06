@@ -1,0 +1,12 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "jmap-mcp-worker",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-11-01",
+	"vars": {
+		// Your JMAP server's session URL.
+		"JMAP_SESSION_URL": "https://mail.example.com/.well-known/jmap"
+		// Optional: "OAUTH_ISSUER": "https://your-tenant.logto.app/oidc",
+		// Optional: "SEND_ALLOWLIST": "you@example.com,@example.org"
+	}
+}

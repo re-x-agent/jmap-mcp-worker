@@ -1,0 +1,29 @@
+{
+  "name": "jmap-mcp-worker",
+  "version": "0.1.0",
+  "description": "MCP server for JMAP mailboxes (Mailflare first, RFC 8620/8621 generic). Runs on Cloudflare Workers or over stdio.",
+  "license": "MIT",
+  "type": "module",
+  "mcpName": "io.github.OWNER/jmap-mcp-worker",
+  "bin": {
+    "jmap-mcp-worker": "./src/stdio.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}

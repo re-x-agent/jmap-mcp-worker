@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.OWNER/jmap-mcp-worker",
+  "title": "JMAP Mail (Mailflare-first)",
+  "description": "Read and search a JMAP mailbox from an MCP client: list mailboxes, search, read bodies, and send to an allowlist. Built for Mailflare, works with RFC 8620/8621 servers.",
+  "version": "0.1.0",
+  "repository": { "url": "https://github.com/OWNER/jmap-mcp-worker", "source": "github" },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "jmap-mcp-worker",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "JMAP_SESSION_URL", "description": "JMAP session URL, e.g. https://mail.example.com/.well-known/jmap", "isRequired": true },
+        { "name": "JMAP_TOKEN", "description": "Bearer token (an app password, API key or OIDC access token accepted by the JMAP server)", "isRequired": true, "isSecret": true },
+        { "name": "SEND_ALLOWLIST", "description": "Comma-separated recipients (address or @domain) send_email may deliver to. Unset keeps sending off.", "isRequired": false }
+      ]
+    }
+  ]
+}
