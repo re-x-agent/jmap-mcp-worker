@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.OWNER/jmap-mcp-worker",
+  "name": "io.github.re-x-agent/jmap-mcp-worker",
   "title": "JMAP Mail (Mailflare-first)",
   "description": "Read and search a JMAP mailbox from an MCP client: list mailboxes, search, read bodies, and send to an allowlist. Built for Mailflare, works with RFC 8620/8621 servers.",
   "version": "0.1.0",
-  "repository": { "url": "https://github.com/OWNER/jmap-mcp-worker", "source": "github" },
+  "repository": { "url": "https://github.com/re-x-agent/jmap-mcp-worker", "source": "github" },
   "packages": [
     {
       "registryType": "npm",

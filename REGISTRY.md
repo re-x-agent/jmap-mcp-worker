@@ -1,18 +1,18 @@
 # Listing metadata
 
-Use these when submitting the server to MCP registries and directories. Replace `OWNER` with the GitHub account or organisation that publishes the repository.
+Use these when submitting the server to MCP registries and directories. The repository is published under the `re-x-agent` GitHub account; change the owner if you move it.
 
 | Field | Value |
 | --- | --- |
 | Name | JMAP Mail MCP (Mailflare-first) |
-| Registry name | `io.github.OWNER/jmap-mcp-worker` |
+| Registry name | `io.github.re-x-agent/jmap-mcp-worker` |
 | One-line description | Read, search and send mail from an MCP client through a JMAP server. Mailflare first, RFC 8620/8621 generic. |
 | Category | Email / Communication / Productivity |
 | Transport | Streamable HTTP (Cloudflare Worker) and stdio |
 | Auth | Pass-through of the caller's `Authorization` header (app password, API key or OIDC access token); OAuth protected-resource metadata when `OAUTH_ISSUER` is set |
 | Tools | `list_accounts`, `list_mailboxes`, `search_emails`, `read_email`, `send_email` (off unless `SEND_ALLOWLIST` is set) |
 | License | MIT |
-| Repository | `https://github.com/OWNER/jmap-mcp-worker` |
+| Repository | `https://github.com/re-x-agent/jmap-mcp-worker` |
 
 ## Submission steps
 

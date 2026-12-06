@@ -4,7 +4,7 @@
   "description": "MCP server for JMAP mailboxes (Mailflare first, RFC 8620/8621 generic). Runs on Cloudflare Workers or over stdio.",
   "license": "MIT",
   "type": "module",
-  "mcpName": "io.github.OWNER/jmap-mcp-worker",
+  "mcpName": "io.github.re-x-agent/jmap-mcp-worker",
   "bin": {
     "jmap-mcp-worker": "./src/stdio.ts"
   },
