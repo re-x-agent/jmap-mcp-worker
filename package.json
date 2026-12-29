@@ -20,10 +20,12 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261201.1",
+    "@types/node": "^22.20.8",
     "typescript": "^5.6.0",
     "wrangler": "^4.0.0"
   },
   "engines": {
     "node": ">=22.6"
-  }
+  },
+  "packageManager": "pnpm@11.28.8"
 }

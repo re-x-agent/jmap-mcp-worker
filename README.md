@@ -29,14 +29,14 @@ The server holds no credentials. Each request carries the caller's `Authorizatio
 ## Run it on Cloudflare
 
 ```sh
-npm install
+pnpm install
 # edit wrangler.jsonc: JMAP_SESSION_URL (and optionally OAUTH_ISSUER, SEND_ALLOWLIST)
-npx wrangler deploy
+pnpm exec wrangler deploy
 ```
 
 Connect an MCP client to `https://<your-worker>/mcp` with an `Authorization: Bearer <token>` header.
 
-Local trial: put `JMAP_SESSION_URL=…` in `.dev.vars` (git-ignored), `npx wrangler dev`, then `JMAP_TOKEN=… node test/live.mjs`.
+Local trial: put `JMAP_SESSION_URL=…` in `.dev.vars` (git-ignored), `pnpm exec wrangler dev`, then `JMAP_TOKEN=… node test/live.mjs`.
 
 ## Run it over stdio
 
@@ -71,8 +71,8 @@ Local trial: put `JMAP_SESSION_URL=…` in `.dev.vars` (git-ignored), `npx wrang
 ## Development
 
 ```sh
-npm test        # node --test, no network
-npm run typecheck
+pnpm test       # node --test, no network
+pnpm run typecheck
 ```
 
 ## License
